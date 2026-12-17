@@ -8,12 +8,12 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 	"github.com/hashicorp/terraform-plugin-framework/diag"
 	"github.com/hashicorp/terraform-plugin-framework/provider"
 	"github.com/hashicorp/terraform-plugin-framework/provider/schema"
 	"github.com/hashicorp/terraform-plugin-framework/tfsdk"
 	"github.com/hashicorp/terraform-plugin-go/tftypes"
-	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 )
 
 func testProviderSchema(t *testing.T) schema.Schema {

@@ -5,13 +5,13 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 	"github.com/hashicorp/terraform-plugin-framework/datasource"
 	"github.com/hashicorp/terraform-plugin-framework/provider"
 	"github.com/hashicorp/terraform-plugin-framework/provider/schema"
 	"github.com/hashicorp/terraform-plugin-framework/resource"
 	"github.com/hashicorp/terraform-plugin-framework/schema/validator"
 	"github.com/hashicorp/terraform-plugin-framework/types"
-	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 )
 
 type enterpriseProvider struct{ version string }

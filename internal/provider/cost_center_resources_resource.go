@@ -7,6 +7,7 @@ import (
 	"strings"
 	"unicode"
 
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 	"github.com/google/go-github/v93/github"
 	"github.com/hashicorp/terraform-plugin-framework/attr"
 	"github.com/hashicorp/terraform-plugin-framework/diag"
@@ -18,7 +19,6 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/resource/schema/stringplanmodifier"
 	"github.com/hashicorp/terraform-plugin-framework/schema/validator"
 	"github.com/hashicorp/terraform-plugin-framework/types"
-	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 )
 
 var (

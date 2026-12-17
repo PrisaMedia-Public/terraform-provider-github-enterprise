@@ -6,9 +6,9 @@ import (
 	"os"
 	"testing"
 
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 	"github.com/hashicorp/terraform-plugin-testing/helper/resource"
 	"github.com/hashicorp/terraform-plugin-testing/terraform"
-	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 )
 
 // Live budget tests create a real cap, so they require the organization fixture

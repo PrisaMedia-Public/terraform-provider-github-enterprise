@@ -10,9 +10,9 @@ import (
 	"sort"
 	"strings"
 
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/provider"
 	"github.com/hashicorp/terraform-plugin-framework/providerserver"
 	"github.com/hashicorp/terraform-plugin-go/tfprotov6"
-	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/provider"
 )
 
 func main() {

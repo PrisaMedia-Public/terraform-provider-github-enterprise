@@ -7,11 +7,11 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 	"github.com/google/go-github/v93/github"
 	"github.com/hashicorp/terraform-plugin-framework/resource"
 	"github.com/hashicorp/terraform-plugin-framework/tfsdk"
 	"github.com/hashicorp/terraform-plugin-framework/types"
-	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 )
 
 func TestPartialOrganizationUpdateRetainsObservedState(t *testing.T) {
