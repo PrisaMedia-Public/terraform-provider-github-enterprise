@@ -19,7 +19,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/types"
 	tfresource "github.com/hashicorp/terraform-plugin-testing/helper/resource"
 	"github.com/hashicorp/terraform-plugin-testing/terraform"
-	"github.com/vmvarela/terraform-provider-github-enterprise/internal/client"
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 )
 
 // Credential-free fixture. Identifier shapes below are invented for the fixture

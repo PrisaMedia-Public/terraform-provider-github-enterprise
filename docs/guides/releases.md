@@ -9,13 +9,14 @@ description: |-
 Every release publishes signed packages for Terraform and OpenTofu. This page
 explains what a release contains and how to verify a download before installing
 it. Maintainer procedures are out of scope; see
-[RELEASING.md](https://github.com/vmvarela/terraform-provider-github-enterprise/blob/master/RELEASING.md).
+[RELEASING.md](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise/blob/master/RELEASING.md).
 
 ## What a release contains
 
-Each `v*` release on
-[GitHub](https://github.com/vmvarela/terraform-provider-github-enterprise/releases)
-provides:
+See [PrisaMedia-Public releases](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise/releases)
+for new builds and the [original releases](https://github.com/vmvarela/terraform-provider-github-enterprise/releases)
+for historical builds. The new registry address is not verified. A signed
+release provides:
 
 - one zip archive per platform: `linux`, `darwin` and `windows`, each for `amd64`
   and `arm64`;
@@ -30,7 +31,8 @@ versions have not been tested.
 ## Verify a download
 
 Set `VERSION` to the release you pinned, without the leading `v`, and download the
-archive, checksum file and signature from that release:
+archive, checksum file and signature from that release. The commands below use
+the original repository for the historical `v0.1.0` build:
 
 ```console
 VERSION=0.1.0
@@ -74,7 +76,7 @@ assuming this one.
 Versions follow `vMAJOR.MINOR.PATCH`, starting at `v0.1.0`. Within a minor
 version the provider preserves resource names, attribute meanings, defaults,
 ownership and import formats, as described in the
-[compatibility contract](https://github.com/vmvarela/terraform-provider-github-enterprise/blob/master/docs/guides/initial-contract.md).
+[compatibility contract](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise/blob/master/docs/guides/initial-contract.md).
 
 Published versions are immutable. Registry pages are rendered from the tagged
 commit, so a documentation or packaging correction ships in a later version and

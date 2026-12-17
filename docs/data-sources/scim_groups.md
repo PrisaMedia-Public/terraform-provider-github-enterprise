@@ -32,4 +32,4 @@ data "github_enterprise_scim_groups" "example" {
 | `groups.scim_group_id` | `String` | Read-only | Opaque, case-sensitive raw SCIM group ID. Use this value, not the data source's Terraform id, as a team's group_id. |
 | `id` | `String` | Read-only | Deterministic query identity: enterprise_slug:groups, plus the escaped filter when set. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

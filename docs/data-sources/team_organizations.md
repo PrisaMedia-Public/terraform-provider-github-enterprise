@@ -29,4 +29,4 @@ data "github_enterprise_team_organizations" "example" {
 | `organization_slugs` | `Set of String` | Read-only | Assigned organization slugs. |
 | `team_id` | `Number` | Required | Numeric enterprise team ID. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

@@ -1,7 +1,7 @@
 terraform {
   required_providers {
     github-enterprise = {
-      source = "vmvarela/github-enterprise"
+      source = "prisamedia-public/github-enterprise"
     }
   }
 }

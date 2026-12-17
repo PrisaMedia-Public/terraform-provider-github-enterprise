@@ -10,7 +10,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-testing/helper/acctest"
 	"github.com/hashicorp/terraform-plugin-testing/helper/resource"
 	"github.com/hashicorp/terraform-plugin-testing/terraform"
-	"github.com/vmvarela/terraform-provider-github-enterprise/internal/client"
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 )
 
 // Live cost center acceptance tests reuse liveGate/liveBaseURL (see their

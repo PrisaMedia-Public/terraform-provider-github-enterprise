@@ -80,7 +80,7 @@ code="$(cat "${dir}/go_${sub}.exit" 2>/dev/null || echo 0)"
 if [ "$code" != "0" ]; then
   echo "go stub: simulated ${sub} failure" >&2
 elif [ "$sub" = "test" ]; then
-  echo "ok  github.com/vmvarela/terraform-provider-github-enterprise/internal/client 0.0s"
+  echo "ok  github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client 0.0s"
 fi
 exit "$code"
 """
@@ -141,7 +141,7 @@ class GoGithubCheckTests(unittest.TestCase):
         (self.repo / "scripts").mkdir(parents=True)
         shutil.copy(SCRIPT, self.repo / "scripts" / "go-github-check.sh")
         (self.repo / "go.mod").write_text(
-            "module github.com/vmvarela/terraform-provider-github-enterprise\n\n"
+            "module github.com/PrisaMedia-Public/terraform-provider-github-enterprise\n\n"
             "go 1.24\n\n"
             "require github.com/google/go-github/v93 v93.0.0\n"
         )

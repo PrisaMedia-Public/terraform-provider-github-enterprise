@@ -11,6 +11,9 @@ does not: enterprise teams, their members and organization assignments, read-onl
 SCIM lookups, cost centers and billing budgets. Both providers can live in the same
 configuration.
 
+The examples use the intended registry address `prisamedia-public/github-enterprise`.
+Availability is not verified; registry installation requires a matching release.
+
 ## 1. Authenticate
 
 Use a classic personal access token from an enterprise owner, exported rather than
@@ -35,7 +38,7 @@ Fine-grained tokens cannot call these endpoints.
 terraform {
   required_providers {
     github-enterprise = {
-      source  = "vmvarela/github-enterprise"
+      source  = "prisamedia-public/github-enterprise"
       version = "~> 0.9.0"
     }
   }

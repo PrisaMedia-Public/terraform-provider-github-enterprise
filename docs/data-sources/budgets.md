@@ -46,4 +46,4 @@ data "github_enterprise_budgets" "all" {
 | `id` | `String` | Read-only | Deterministic query identity: enterprise_slug:budgets, plus the escaped filters when set. |
 | `username` | `String` | Optional | Filter the consumed-amount details by this login, which is what GitHub documents the parameter for. Use it together with `budget_scope = "user"`. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

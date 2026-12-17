@@ -69,4 +69,4 @@ resource "github_enterprise_budget" "ai_credits" {
 terraform import github_enterprise_budget.actions my-enterprise:BUDGET_ID
 ```
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

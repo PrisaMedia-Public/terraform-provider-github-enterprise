@@ -16,7 +16,7 @@ Manages GitHub Enterprise Cloud teams, cost centers, budgets and secret scanning
 terraform {
   required_providers {
     github-enterprise = {
-      source = "vmvarela/github-enterprise"
+      source = "prisamedia-public/github-enterprise"
     }
   }
 }
@@ -45,4 +45,4 @@ resource "github_enterprise_team" "platform" {
 | `enterprise_slug` | `String` | Optional | Enterprise account slug. Defaults to GITHUB_ENTERPRISE_SLUG and is inherited by every resource and data source that omits enterprise_slug. A value set on the block wins over this one. |
 | `token` | `String` | Optional | Classic PAT or enterprise GitHub App access token. Cost centers require manage_billing:enterprise for a classic PAT; App Enterprise billing permission is not generally available, so verify availability and required operations before using an App. Defaults to GITHUB_ENTERPRISE_TOKEN, then GITHUB_TOKEN. Prefer environment variables to keep credentials out of configuration. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

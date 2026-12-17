@@ -11,7 +11,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/datasource"
 	"github.com/hashicorp/terraform-plugin-framework/tfsdk"
 	"github.com/hashicorp/terraform-plugin-framework/types"
-	"github.com/vmvarela/terraform-provider-github-enterprise/internal/client"
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 )
 
 const budgetFixture = `{"id":"b1","budget_scope":"user","user":"octocat","budget_type":"BundlePricing",

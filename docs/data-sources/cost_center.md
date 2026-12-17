@@ -34,4 +34,4 @@ data "github_enterprise_cost_center" "example" {
 | `resources.type` | `String` | Read-only | GitHub resource type, for example User, Org, Repo or Team. |
 | `state` | `String` | Read-only | State reported by GitHub, or null when omitted. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

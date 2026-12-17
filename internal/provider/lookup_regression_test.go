@@ -13,7 +13,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/resource"
 	"github.com/hashicorp/terraform-plugin-framework/tfsdk"
 	"github.com/hashicorp/terraform-plugin-framework/types"
-	"github.com/vmvarela/terraform-provider-github-enterprise/internal/client"
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/client"
 )
 
 func lookupClient(t *testing.T, handler http.HandlerFunc) *client.Client {

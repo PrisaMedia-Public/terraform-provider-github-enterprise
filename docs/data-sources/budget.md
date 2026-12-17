@@ -39,4 +39,4 @@ data "github_enterprise_budget" "actions" {
 | `prevent_further_usage` | `Bool` | Read-only | Whether GitHub blocks additional spending once the budget is exceeded. |
 | `username` | `String` | Read-only | Login the budget applies to, or null for other scopes. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

@@ -10,10 +10,11 @@ This page defines what each resource owns, how the provider behaves when GitHub
 returns incomplete data, and which compatibility commitments apply to the
 published release line, from the first 0.1.0 build through the current 0.9.x
 family. Release mechanics are covered by the
-[release verification guide](https://github.com/vmvarela/terraform-provider-github-enterprise/blob/master/docs/guides/releases.md).
+[release verification guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise/blob/master/docs/guides/releases.md).
 
 The provider complements `integrations/github` with enterprise teams, cost centers,
-billing budgets and secret scanning custom patterns missing from the official provider. Its source is `vmvarela/github-enterprise`, its
+billing budgets and secret scanning custom patterns missing from the official provider.
+Its intended registry source is `prisamedia-public/github-enterprise` (availability is not verified), its
 local name is `github-enterprise`, and resource and data source types start with
 `github_enterprise_`. The prefix is shared with some official resources: every
 resource and data source must explicitly select `provider = github-enterprise`, or
@@ -201,7 +202,7 @@ asserted elsewhere. Data-residency hosts are supported through `base_url` or
 
 Coexistence with `integrations/github` 6.13.0 was verified against a test
 enterprise: the [complete
-example](https://github.com/vmvarela/terraform-provider-github-enterprise/tree/master/examples/complete)
+example](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise/tree/master/examples/complete)
 planned, applied and destroyed a team, its direct membership and one organization
 assignment while the official provider read the enterprise account, leaving no
 residue. Import creates a binding; it does not transfer ownership from another

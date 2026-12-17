@@ -5,7 +5,7 @@ terraform {
       version = "= 6.13.0"
     }
     github-enterprise = {
-      source  = "vmvarela/github-enterprise"
+      source  = "prisamedia-public/github-enterprise"
       version = "~> 0.9.0"
     }
   }

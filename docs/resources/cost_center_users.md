@@ -40,4 +40,4 @@ resource "github_enterprise_cost_center_users" "example" {
 terraform import github_enterprise_cost_center_users.example my-enterprise:COST_CENTER_ID
 ```
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

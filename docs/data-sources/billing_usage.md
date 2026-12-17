@@ -55,4 +55,4 @@ data "github_enterprise_billing_usage" "cost_center" {
 | `usage_items.unit_type` | `String` | Read-only | Unit the quantity is measured in. |
 | `year` | `String` | Optional | Calendar year to report on. Omitted means the current year. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

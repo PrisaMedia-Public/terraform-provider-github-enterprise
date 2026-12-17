@@ -2,7 +2,7 @@
 
 Use Terraform or OpenTofu to manage GitHub Enterprise Cloud teams, cost centers, budgets and secret scanning custom patterns without taking over your repositories and organizations. Keep those in [`integrations/github`](https://registry.terraform.io/providers/integrations/github/latest/docs); use this provider for the enterprise-level gaps.
 
-Version **0.1.0** supports enterprise teams, direct membership and organization assignments. Version **0.2.0** adds cost centers and their billing assignments. Check [releases](https://github.com/vmvarela/terraform-provider-github-enterprise/releases) for published builds. GitHub Enterprise Server is not supported.
+Version **0.1.0** supports enterprise teams, direct membership and organization assignments. Version **0.2.0** adds cost centers and their billing assignments. See the [release guide](docs/guides/releases.md) for new and historical builds. GitHub Enterprise Server is not supported.
 
 Version **0.3.0** adds read-only SCIM user and group lookups for Enterprise Managed Users. These data sources are not available in 0.2.x; provisioning and membership stay with your identity provider (IdP).
 
@@ -39,13 +39,13 @@ Start with the [quickstart](docs/guides/quickstart.md) if you want one page from
 
 ## Create a team
 
-Use a published 0.9.x release for this example. Save it as `main.tf`, replace `my-enterprise` with your enterprise slug, and set a token as described under [Authentication](#authentication). The team starts without organization assignments:
+`prisamedia-public/github-enterprise` is the intended registry address; availability is not verified. Use the example once a matching release is published there, or use the [local build instructions](#development). Save it as `main.tf`, replace `my-enterprise` with your enterprise slug, and set a token as described under [Authentication](#authentication). The team starts without organization assignments:
 
 ```hcl
 terraform {
   required_providers {
     github-enterprise = {
-      source  = "vmvarela/github-enterprise"
+      source  = "prisamedia-public/github-enterprise"
       version = "~> 0.9.0"
     }
   }
@@ -146,7 +146,7 @@ To use that binary, point `TF_CLI_CONFIG_FILE` at a dedicated file with your abs
 ```hcl
 provider_installation {
   dev_overrides {
-    "vmvarela/github-enterprise" = "/absolute/path/to/terraform-provider-github-enterprise/bin"
+    "prisamedia-public/github-enterprise" = "/absolute/path/to/terraform-provider-github-enterprise/bin"
   }
   direct {}
 }

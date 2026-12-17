@@ -40,8 +40,8 @@ Python 3, Terraform 1.14.3 and OpenTofu 1.11.0 installed. The command:
    negative cases against copies of that snapshot — a signature carrying
    another fingerprint, and altered checksums whose signature still verifies —
    and confirms the untouched snapshot still verifies.
-4. Installs the Linux amd64 package through a filesystem mirror under the actual
-   `vmvarela/github-enterprise` address, using each CLI's default registry host.
+4. Installs the Linux amd64 package through a filesystem mirror under the intended
+   `prisamedia-public/github-enterprise` address, using each CLI's default registry host.
 5. Downloads the pinned official provider, validates the complete example and
    loads both provider schemas. These checks do not call the enterprise API.
 6. Removes the disposable keyring and passphrase, including after failure.
@@ -51,6 +51,12 @@ verification explicitly before installation. The two clean consumer directories
 have no development overrides or inherited plugin caches. The build output stays
 in the ignored `dist/` directory for inspection. No production signing key is
 available to pull-request validation, including fork PRs.
+
+The mirror check does not prove registry availability. Before publishing from
+PrisaMedia-Public, confirm registration of `prisamedia-public/github-enterprise`
+in each registry and verify its association with this repository and the
+approved signing key. This is a separate provider address; previous releases
+and consumers' lock files and state do not move with the repository identity.
 
 ## Signing key
 

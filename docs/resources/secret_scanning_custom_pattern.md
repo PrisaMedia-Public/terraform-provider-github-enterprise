@@ -52,4 +52,4 @@ resource "github_enterprise_secret_scanning_custom_pattern" "example" {
 terraform import github_enterprise_secret_scanning_custom_pattern.example my-enterprise:PATTERN_ID
 ```
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

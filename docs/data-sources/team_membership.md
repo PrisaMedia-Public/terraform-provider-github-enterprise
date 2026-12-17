@@ -32,4 +32,4 @@ data "github_enterprise_team_membership" "example" {
 | `user_id` | `Number` | Read-only | Numeric user ID. |
 | `username` | `String` | Required | GitHub username. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

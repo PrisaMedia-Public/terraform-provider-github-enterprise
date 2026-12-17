@@ -32,4 +32,4 @@ data "github_enterprise_teams" "example" {
 | `teams.slug` | `String` | Read-only | GitHub-generated slug. |
 | `teams.team_id` | `Number` | Read-only | Numeric team ID. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

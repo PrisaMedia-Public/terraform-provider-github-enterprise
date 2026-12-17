@@ -41,4 +41,4 @@ resource "github_enterprise_team" "example" {
 terraform import github_enterprise_team.example my-enterprise:123456
 ```
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

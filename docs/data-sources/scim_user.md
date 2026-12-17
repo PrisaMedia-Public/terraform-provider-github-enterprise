@@ -33,4 +33,4 @@ data "github_enterprise_scim_user" "example" {
 | `scim_user_id` | `String` | Required | Opaque, case-sensitive SCIM user ID from GitHub. |
 | `user_name` | `String` | Read-only | SCIM userName, which is not necessarily the normalized GitHub login; null when omitted. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.

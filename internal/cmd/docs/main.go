@@ -12,7 +12,7 @@ import (
 
 	"github.com/hashicorp/terraform-plugin-framework/providerserver"
 	"github.com/hashicorp/terraform-plugin-go/tfprotov6"
-	"github.com/vmvarela/terraform-provider-github-enterprise/internal/provider"
+	"github.com/PrisaMedia-Public/terraform-provider-github-enterprise/internal/provider"
 )
 
 func main() {
@@ -72,7 +72,7 @@ func writeDoc(title, path, example string, schema *tfprotov6.Schema, importText 
 	if importText != "" {
 		fmt.Fprintf(&out, "\n## Import\n\n```sh\n%s```\n", importText)
 	}
-	fmt.Fprintln(&out, "\nSee the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.")
+	fmt.Fprintln(&out, "\nSee the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.")
 	if err := os.MkdirAll(filepath.Dir(path), 0755); err != nil { // #nosec G301 -- Generated public Registry docs must be readable; these directories contain no secrets.
 		return err
 	}

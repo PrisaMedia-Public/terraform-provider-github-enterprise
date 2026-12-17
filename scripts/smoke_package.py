@@ -30,7 +30,7 @@ def main():
         with tempfile.TemporaryDirectory(prefix=f"provider-{cli}-") as temp:
             root = Path(temp)
             mirror = root / "mirror"
-            target = mirror / host / "vmvarela" / "github-enterprise"
+            target = mirror / host / "prisamedia-public" / "github-enterprise"
             target.mkdir(parents=True)
             shutil.copy2(archive, target / archive.name)
             work = root / "consumer"
@@ -38,7 +38,7 @@ def main():
             config = work / "main.tf"
             text = config.read_text()
             text, count = re.subn(
-                r'(source\s*=\s*"vmvarela/github-enterprise"\s+version\s*=\s*)"[^"]*"',
+                r'(source\s*=\s*"prisamedia-public/github-enterprise"\s+version\s*=\s*)"[^"]*"',
                 r'\1"= ' + version + r'"',
                 text)
             if count != 1:
@@ -46,8 +46,8 @@ def main():
             config.write_text(text)
             cli_config = root / "cli.tfrc"
             cli_config.write_text('provider_installation {\n'
-                f'  filesystem_mirror {{\n    path = {json.dumps(str(mirror))}\n    include = ["{host}/vmvarela/github-enterprise"]\n  }}\n'
-                f'  direct {{ exclude = ["{host}/vmvarela/github-enterprise"] }}\n'
+                f'  filesystem_mirror {{\n    path = {json.dumps(str(mirror))}\n    include = ["{host}/prisamedia-public/github-enterprise"]\n  }}\n'
+                f'  direct {{ exclude = ["{host}/prisamedia-public/github-enterprise"] }}\n'
                 '}\n')
             env = os.environ.copy()
             # No cached plugin, inherited credentials or development override may hide a broken package.
@@ -58,7 +58,7 @@ def main():
             run(cli, "init", "-backend=false", "-input=false", "-no-color", cwd=work, env=env)
             run(cli, "validate", "-no-color", cwd=work, env=env)
             schemas = json.loads(run(cli, "providers", "schema", "-json", cwd=work, env=env))["provider_schemas"]
-            ours = schemas[f"{host}/vmvarela/github-enterprise"]
+            ours = schemas[f"{host}/prisamedia-public/github-enterprise"]
             official = schemas[f"{host}/integrations/github"]
             expected_resources = {
                 "github_enterprise_team", "github_enterprise_team_membership",
@@ -80,7 +80,7 @@ def main():
                 raise ValueError("Installed package does not match the provider contract")
             if "github_enterprise" not in official["data_source_schemas"]:
                 raise ValueError("Official provider did not load alongside the enterprise provider")
-            print(f"{cli}: installed {host}/vmvarela/github-enterprise {version}; validated complete example and both provider schemas.")
+            print(f"{cli}: installed {host}/prisamedia-public/github-enterprise {version}; validated complete example and both provider schemas.")
 
 
 if __name__ == "__main__":

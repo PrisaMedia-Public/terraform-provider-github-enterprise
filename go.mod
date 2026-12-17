@@ -1,4 +1,4 @@
-module github.com/vmvarela/terraform-provider-github-enterprise
+module github.com/PrisaMedia-Public/terraform-provider-github-enterprise
 
 go 1.26.6
 

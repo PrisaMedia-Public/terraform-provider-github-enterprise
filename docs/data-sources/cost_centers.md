@@ -36,4 +36,4 @@ data "github_enterprise_cost_centers" "example" {
 | `id` | `String` | Read-only | enterprise_slug:state. |
 | `state` | `String` | Optional | Filter: active (default) or deleted. |
 
-See the [provider guide](https://github.com/vmvarela/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
+See the [provider guide](https://github.com/PrisaMedia-Public/terraform-provider-github-enterprise#authentication) for authentication, ownership and compatibility requirements.
